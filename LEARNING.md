@@ -266,7 +266,7 @@
 - 6 eval cases from my real chat (40 cases, 40/40). One first-run failure was my rule again: a short joke plus "What would you like to know?" counted as 3 sentences against a limit of 2. 65 tests.
 - Lesson: talk to your own product like a stranger would. The evals only test what I thought to test.
 
-**My answer (1):** Being right isn't the same as sounding natural. When a friend asks me something, I just answer. I don't say "as I wrote in my book notes" every time. Doing that in every answer felt like a lecture, and a real visitor told me so. The "Read more" links under each answer already show where it came from, so the bot only needs to name a book when someone asks about it.
+**My answer (1):** Being right isn't the same as sounding natural. When a friend asks me something, I just answer. I don't say "as I wrote in my book notes" every time. Doing that in every answer felt like a lecture, and I told it so myself. The "Read more" links under each answer already show where it came from, so the bot only needs to name a book when someone asks about it.
 
 **My answer (2):** Each answer is written on its own. Claude doesn't see how its other answers started, so it can't know whether it's repeating itself, and "vary" means nothing to it. A clear rule like "don't start with Ha" works in every single answer. Now my eval checks it too.
 
