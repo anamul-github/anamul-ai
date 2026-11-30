@@ -353,3 +353,16 @@
 **My answer (2):** The score changes from run to run, because Claude's answers vary a little each time. The latest run was 42/43, while the card said 40/40. A fixed number on my website would soon be out of date or look too perfect. Saying what the eval checks, like privacy questions and prompt attacks, stays true and says more about how I work.
 
 **My answer (3):** Many of those chats were my own tests and checks after deploys, and I can't tell them apart from real visitors because I don't save names or IPs. Writing "143 conversations" would make it sound like more people used it than really did. Every number on my resume should be one I can explain honestly in an interview.
+
+## v1.0 (Nov 28): Released
+- The bot is version 1.0.0: `__version__` in the code, reported at `/` on the live bot, and a test checks that `pyproject.toml` agrees. Tagged `v1.0.0` on GitHub and deployed with Deploy #7. 73 tests.
+- On my website, "v1.0" replaced "Beta" in the chat, the bubble, the homepage box and the project card. The site's number is its own constant, so a new release means changing it in both repos.
+- The chat got simpler: one short greeting ("Hi! I'm Anamul's AI avatar. What would you like to know?") and no suggestion buttons.
+- A bug found while checking the live page: the empty text box loaded 128 px tall instead of 36 px. The box-sizing code was from Nov 9, so v1.0 didn't cause it. Fix: size the box to its text only when there is text.
+- Nov 30: while preparing my recap post I found a speed claim that wasn't a fair comparison, and corrected it (see Day 19).
+
+**My answer (1):** The version tells visitors this is a finished release, and tells me which one they're using. There are two numbers, though. The badge on my website is a constant in the website's code, and the bot reports its own version from its own code. They aren't connected, so I have to update both when I release a new version.
+
+**My answer (2):** A git tag is a name that points to one exact commit. Commits keep moving forward, but `v1.0.0` always points to the code I released, so I can go back to it or compare it with what came later. It's a snapshot, so later fixes, like my corrected README, aren't in it.
+
+**My answer (3):** We saw it in a screenshot of the live page: the empty box looked too tall. Measuring it showed 128 px, with a requested height of 396 px. The code that sizes the box was from Nov 9, so v1.0 didn't cause it. The most likely reason is that it measured itself while the page was still animating and the box was narrow, so the placeholder wrapped onto many lines. I didn't prove that part, but sizing only when there's text fixed it.

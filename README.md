@@ -48,7 +48,7 @@ flowchart LR
 | AI | Claude API (Opus 5.5, structured output, streaming), Voyage AI embeddings |
 | Cloud | AWS Lambda (container image, arm64), ECR, DynamoDB, CloudWatch, SNS, Budgets, IAM |
 | Infrastructure and CI/CD | Terraform, GitHub Actions (OIDC), Docker |
-| Quality | pytest (71 tests), an eval set (43 questions) |
+| Quality | pytest (73 tests), an eval set (43 questions) |
 | Website | React, Vite, Tailwind CSS, on Vercel ([my-website](https://www.anamulhasan.com)) |
 
 ## Project layout
