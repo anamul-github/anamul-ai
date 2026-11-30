@@ -130,7 +130,7 @@ My strongest area is the MERN stack: MongoDB, Express, React, and Node.js. I'm c
 
 I'm comfortable with C#, Python, Java, PostgreSQL, Next.js, TypeScript, Docker, Ansible, AWS, Firebase, and Vercel.
 
-Right now I'm learning to build AI applications. Through my Anamul AI project, I'm working with Python, FastAPI, and automated testing with pytest; the Claude API and prompt design; RAG, which means finding the right information and letting the AI answer from it; embeddings and search by meaning with Voyage AI; and deploying to AWS with Docker. Next, I'm adding streaming answers, Terraform, and GitHub Actions. I'm also pursuing my master's in Computer Science at Georgia Tech, specializing in AI.
+Right now I'm learning to build AI applications. Through my Anamul AI project, I'm working with Python, FastAPI, and automated testing with pytest; the Claude API and prompt design; RAG, which means finding the right information and letting the AI answer from it; embeddings and search by meaning with Voyage AI; and deploying to AWS with Docker. I've also added streaming answers, set up its AWS resources as code with Terraform, and built tests and deploys with GitHub Actions. I'm also pursuing my master's in Computer Science at Georgia Tech, specializing in AI.
 
 ## How do I approach a problem I've never seen before?
 
@@ -186,7 +186,7 @@ I'm open to Software Engineering, Software Developer, and DevOps roles. For more
 
 ## Why am I excited about AI, and why am I learning Python now?
 
-We're living in the AI era. AI is changing how software gets built and what it can do, and I want to be one of the people building with it, not just using it. That's why I'm pursuing my master's in Computer Science at Georgia Tech with a focus on AI, and why I'm building Anamul AI, a chatbot that answers questions about me from my own writing.
+We're living in the AI era. AI is changing how software gets built and what it can do, and I want to be one of the people building with it, not just using it. That's why I'm pursuing my master's in Computer Science at Georgia Tech with a focus on AI, and why I built Anamul AI, a chatbot that answers questions about me from my own writing.
 
 Python is the language of AI. Most AI tools, libraries, and research use it, so learning it well opens the door to building real AI applications. JavaScript and React are still a big part of what I do, and the chat on my website is built with React. But for AI work, I'm building my new projects in Python.
 

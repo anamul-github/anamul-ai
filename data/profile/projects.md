@@ -44,7 +44,7 @@ My website and blog, with a publishing system and serverless API I built from sc
 
 ## Anamul AI (this chatbot)
 
-Software Engineer, 2026 – present. Status: beta. Chat: https://www.anamulhasan.com/chat. Code: https://github.com/anamul-github/anamul-ai
+Software Engineer, 2026 – present. Status: v1.0, released November 2026. Chat: https://www.anamulhasan.com/chat. Code: https://github.com/anamul-github/anamul-ai
 
 An AI version of me that answers questions about my work, projects, and writing, using my own words as its source.
 
@@ -53,7 +53,7 @@ An AI version of me that answers questions about my work, projects, and writing,
 **What I built:**
 - A Python and FastAPI service that splits my resume, articles, and book notes into small sections, then finds the ones closest in meaning to each question (RAG with Voyage AI embeddings).
 - Answers written by Claude in my voice, from those sections only, that appear word by word as they're written. If my writing doesn't cover a question, it says so instead of guessing.
-- An eval set of 40 questions with rules for a good answer, so I can measure every change (40/40 today), plus 65 automated tests.
+- An eval set of 43 questions with rules for a good answer, including privacy questions and prompt attacks, so I can measure every change, plus 73 automated tests.
 - AWS Lambda from a Docker image, with the AWS setup written as code in Terraform and one-click deploys from GitHub Actions, with no AWS keys stored in GitHub.
 - Email alerts for failed answers, crashes, and traffic spikes, a $5 cost budget, and a question limit per visitor.
 - The chat page, the floating chat bubble, and the Ask box on this site's homepage.
