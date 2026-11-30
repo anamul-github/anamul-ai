@@ -1,8 +1,7 @@
 # The bot as an AWS Lambda container image.
 # AWS's Lambda Web Adapter runs it as a normal web server (uvicorn) inside Lambda. That's what lets an
 # answer stream to the visitor word by word; the old Mangum handler could only send it all at the end.
-# Built on AWS's own Lambda Python image: Lambda keeps its layers cached, so cold starts load much faster
-# than a generic Python image (that one went past Lambda's 10-second startup limit).
+# Built on AWS's own Lambda Python image. The first start of any new image is still slow; deploy.sh warms it up.
 # Build: docker build --platform linux/arm64 -t anamul-ai .
 FROM public.ecr.aws/lambda/python:3.13
 

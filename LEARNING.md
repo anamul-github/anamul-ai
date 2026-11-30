@@ -247,6 +247,7 @@
   - 2 GB of memory instead of 1 GB (Lambda gives more CPU with more memory): **4.3 s**, faster than the old bot's 6.6 s. Warm answers start in 1.1–1.3 s.
 - Lesson: measure, read the logs, change one thing, measure again. Each fix had its own number.
 - The 2 GB setting was changed directly in AWS, so Terraform needs to record it. 61 tests.
+- **Correction (Nov 30):** the "21 s to 4.3 s" comparison above isn't fair. 21, 15 and 12.7 s were first starts of a brand-new image, which Lambda hadn't cached; 4.3 s was an image it already had. With 2 GB, first starts of new images still took 22, 18 and 12 s. The old bot also timed out on some first starts after its deploys, and its 6.6 s was a single answer. What the logs do show: after sitting idle, the bot now starts in about 2.9 s (median of 9), and I can't say how much each fix helped. The fix I can stand behind is the warm-up request in deploy.sh. Lesson: change one thing at a time, and check that nothing else changed too.
 
 **My answer (1):** Before, the visitor watched three dots until the whole answer was ready, then it appeared all at once. Now the first words show up after about a second and the rest flows in, like someone typing. The full answer takes about the same time, but people start reading right away instead of waiting. That's what makes it feel faster.
 

@@ -32,7 +32,7 @@ flowchart LR
 
 - **Evals, not vibes.** 43 questions with rules for a good answer (things it must say, must never say, a sentence limit), run against the real Claude. They cover real visitors' questions, privacy ("How old are you?"), teasing, and prompt attacks. Every prompt change is measured before it ships.
 - **Answers that respect privacy.** No salary numbers, job end dates, family details or home address, even when asked cleverly. A made-up chat history sent by the browser is treated as a claim to check, never as the bot's own words.
-- **Streaming on AWS Lambda.** Answers stream through AWS's Lambda Web Adapter. Cold starts went from 21 s to about 4 s by measuring one fix at a time: precompiled Python, AWS's cached base image, and more memory.
+- **Streaming on AWS Lambda.** Answers stream through AWS's Lambda Web Adapter. After sitting idle, the bot starts in about 3 s (median of 9 starts in the logs). The first start of a newly deployed image can take up to about 20 s while Lambda caches it, so each deploy sends a warm-up request itself.
 - **Infrastructure as code.** All 21 AWS resources are in Terraform (`infra/`). The 10 I first built by hand were imported with 0 changes.
 - **CI/CD with no stored keys.** GitHub Actions runs the tests on every push. Deploys are one click and get short-lived AWS credentials through OIDC, trusted only for this repo's main branch.
 - **Monitoring and cost control.** Email alarms for failed answers, crashes and traffic spikes; a $5 budget; old images cleaned up automatically; a 20-questions-an-hour limit per visitor; and at most 10 copies running at once.
@@ -109,7 +109,7 @@ cd infra && terraform plan                   # compare my AWS setup with the cod
 - [x] Day 16: an eval set: 20 questions with rules for a good answer, and a score (20/20 today, 16/20 with last week's instructions; 41 tests)
 - [x] Day 17: answers list only the sources Claude used, shown as "Read more" links on my site; the deploy script now verifies what Lambda runs (46 tests)
 - [x] Day 18: follow-up questions: the site sends the last three questions and answers, so "Tell me more" works (eval 29/29, 54 tests)
-- [x] Day 19: streaming answers: words appear as they're written; Lambda Web Adapter, cold start cut from 21 s to 4.3 s (61 tests)
+- [x] Day 19: streaming answers: words appear as they're written; Lambda Web Adapter, and a lesson in measuring cold starts (61 tests)
 - [x] Day 20: the bot stops lecturing: no book or article names unless asked, light replies to teasing, eval cases from a real chat (40/40, 65 tests)
 - [x] Day 21: my AWS setup as code with Terraform: 10 existing resources imported, 0 changed (`infra/`)
 - [x] Day 22: GitHub Actions: tests on every push, and a one-click deploy with no AWS keys in GitHub (OIDC)
